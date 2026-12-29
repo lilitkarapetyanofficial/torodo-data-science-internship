@@ -2,15 +2,15 @@
 
 Jupyter notebook analyses by Lilit Karapetyan for the Torodo by Workora Data Science Internship.
 
-| Task | Notebook | Data and status |
-| --- | --- | --- |
-| 1 | — | Source pending. |
-| 2 | [Control Charts for Solar Plant Output](https://colab.research.google.com/drive/1MF0pHj4kcNjMS_JEDjZ4npJdciNrjuTF?usp=drive_link) | Synthetic dataset available in the download bundle. |
-| 3 | [Survey Weighting by Raking](https://colab.research.google.com/drive/1lSsDdGpj2uUVaKST2wYasVDrL1EiJDk9?usp=drive_link) | Draft. The customer-register data and weighted result are pending. |
-| 4 | [Difference-in-Differences Programme Evaluation](https://colab.research.google.com/drive/1fm1TTvN9cgDED1evfc2BTtmEhr7a-Gnz?usp=drive_link) | Synthetic dataset available in the download bundle. |
-| 5 | [Randomised Experiment Analysis](https://colab.research.google.com/drive/1MpmH8HEYYVa6MPS3cWU_6GgWPg-f0gti?usp=drive_link) | Saved outputs are available. Rerunning requires the original dataset. |
-| 6 | [Urgent-Message Text Classifier](https://colab.research.google.com/drive/1IJGdD7cczvgZhyaq4pLUbaLBsMJAHVX9?usp=drive_link) | Synthetic dataset available in the download bundle. |
+| Task | GitHub notebook | Colab original | Dataset |
+| --- | --- | --- | --- |
+| 1 | Source pending | — | — |
+| 2 | [Control Charts for Solar Plant Output](task-02-control-charts.ipynb) | [View in Colab](https://colab.research.google.com/drive/1MF0pHj4kcNjMS_JEDjZ4npJdciNrjuTF?usp=drive_link) | Synthetic CSVs in the internship ZIP. |
+| 3 | [Survey Weighting by Raking](task-03-survey-weighting.ipynb) | [View in Colab](https://colab.research.google.com/drive/1lSsDdGpj2uUVaKST2wYasVDrL1EiJDk9?usp=drive_link) | Draft. Register margins and weighted result pending. |
+| 4 | [Difference-in-Differences Programme Evaluation](task-04-difference-in-differences.ipynb) | [View in Colab](https://colab.research.google.com/drive/1fm1TTvN9cgDED1evfc2BTtmEhr7a-Gnz?usp=drive_link) | Synthetic CSVs in the internship ZIP. |
+| 5 | [Randomised Experiment Analysis](task-05-randomised-experiment.ipynb) | [View in Colab](https://colab.research.google.com/drive/1MpmH8HEYYVa6MPS3cWU_6GgWPg-f0gti?usp=drive_link) | Original Torodo kit required to rerun. |
+| 6 | [Urgent-Message Text Classifier](task-06-urgent-message-classifier.ipynb) | [View in Colab](https://colab.research.google.com/drive/1IJGdD7cczvgZhyaq4pLUbaLBsMJAHVX9?usp=drive_link) | Synthetic CSVs in the internship ZIP. |
 
-Topics include statistical process control, survey weighting, difference-in-differences, randomised experiment analysis, and text classification.
+The GitHub files contain the Python and write-ups. The linked Colab originals retain their saved tables and charts.
 
-Torodo describes the provided practice data as synthetic.
+To run the notebooks locally, install JupyterLab, pandas, NumPy, Matplotlib, SciPy, and scikit-learn. Keep the data archives from the internship ZIP alongside their notebooks. The supplied Torodo data is synthetic.
