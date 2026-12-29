@@ -1,25 +1,16 @@
 # Torodo Data Science Internship
 
-Jupyter notebooks by Lilit Karapetyan for the Torodo by Workora Data Science Internship.
+Jupyter notebook analyses by Lilit Karapetyan for the Torodo by Workora Data Science Internship.
 
 | Task | Notebook | Data and status |
 | --- | --- | --- |
-| 1 | — | Notebook or task details pending. |
-| 2 | [Control Charts for Solar Plant Output](task-02-control-charts.ipynb) | [Synthetic CSVs](task-02-data.zip) included. |
-| 3 | [Survey Weighting by Raking](task-03-survey-weighting.ipynb) | Draft with saved unweighted output. Requires `survey_responses.csv` and `customer_register_margins.csv`. |
-| 4 | [Difference-in-Differences Programme Evaluation](task-04-difference-in-differences.ipynb) | [Synthetic CSVs](task-04-data.zip) included. |
-| 5 | [Randomised Experiment Analysis](task-05-randomised-experiment.ipynb) | Saved outputs included. Rerunning requires the Torodo Task 5 ZIP containing `bills.csv`, `customers.csv`, and `villages.csv`. |
-| 6 | [Urgent-Message Text Classifier](task-06-urgent-message-classifier.ipynb) | [Synthetic CSVs](task-06-data.zip) included. |
+| 1 | — | Source pending. |
+| 2 | [Control Charts for Solar Plant Output](https://colab.research.google.com/drive/1MF0pHj4kcNjMS_JEDjZ4npJdciNrjuTF?usp=drive_link) | Synthetic dataset available in the download bundle. |
+| 3 | [Survey Weighting by Raking](https://colab.research.google.com/drive/1lSsDdGpj2uUVaKST2wYasVDrL1EiJDk9?usp=drive_link) | Draft. The customer-register data and weighted result are pending. |
+| 4 | [Difference-in-Differences Programme Evaluation](https://colab.research.google.com/drive/1fm1TTvN9cgDED1evfc2BTtmEhr7a-Gnz?usp=drive_link) | Synthetic dataset available in the download bundle. |
+| 5 | [Randomised Experiment Analysis](https://colab.research.google.com/drive/1MpmH8HEYYVa6MPS3cWU_6GgWPg-f0gti?usp=drive_link) | Saved outputs are available. Rerunning requires the original dataset. |
+| 6 | [Urgent-Message Text Classifier](https://colab.research.google.com/drive/1IJGdD7cczvgZhyaq4pLUbaLBsMJAHVX9?usp=drive_link) | Synthetic dataset available in the download bundle. |
 
-## Run locally
+Topics include statistical process control, survey weighting, difference-in-differences, randomised experiment analysis, and text classification.
 
-From this directory, install the Python dependencies and open the notebooks.
-
-```bash
-python -m pip install -r requirements.txt
-python -m jupyter lab
-```
-
-Keep the dataset ZIPs alongside the notebooks. For Task 5, place the original kit in this directory as `torodo-data-science-task-5.zip`. For Task 3, place the two CSVs in this directory and verify the customer-register margins before reporting a weighted estimate.
-
-The included CSVs come from Torodo's synthetic training kits for a fictional solar mini-grid operator. The notebook analyses are Lilit Karapetyan's internship work.
+Torodo describes the provided practice data as synthetic.
